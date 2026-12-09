@@ -1,0 +1,13 @@
+To get a free Azure Database for PostgreSQL, you can use an Azure free account. This allows you to try Azure Database for PostgreSQL for free with the following monthly limits:
+
+750 hours of a Burstable B1MS instance, which is enough to run a database instance continuously each month.
+32 GB storage and 32 GB backup storage.
+Here's how you can create a free Azure Database for PostgreSQL flexible server instance:
+
+Sign in to the Azure portal with your Azure free account.
+Search for and select Azure Database for PostgreSQL servers.
+Select Create to start the creation process.
+Enter the basic settings for your new PostgreSQL flexible server instance, such as subscription, resource group, server name, region, and PostgreSQL version.
+For the Compute + storage setting, select the Burstable B1MS instance and ensure storage is less than or equal to 32 GB.
+Select Create to provision the server.
+This setup allows you to explore and use Azure Database for PostgreSQL without incurring charges, as long as you stay within the free account limits.
