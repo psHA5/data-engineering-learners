@@ -1,0 +1,10 @@
+To get a free Azure SQL Database, you can utilize the Azure SQL Database free tier. This tier provides recurring monthly allowances for new development and proof-of-concept databases. Here's how you can create a free tier database using the Azure portal:
+
+Go to the Azure SQL hub.
+In the "Create a database" pane, select "Start free."
+On the "Basics" tab, under "Project details," select your subscription and resource group.
+Under "Database details," provide a database name and select or create a logical server.
+The "Cost summary" will show an estimated cost of zero, indicating the free tier.
+Optionally, you can use sample data by setting "Use existing data" to "Sample" under "Additional settings."
+Select "Review + create" and then "Create."
+The free tier provides 100,000 vCore seconds, 32 GB of data, and 32 GB of backup storage free per month for the lifetime of your subscription. You can create up to 10 free tier General Purpose databases per Azure subscription.
